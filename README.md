@@ -1,112 +1,192 @@
 
-<h1 align="center">👋 Hey, I'm Kiran!</h1>
-<h3 align="center">AI & ML Enthusiast | Python Developer | Aspiring Data Analyst</h3>
+<div align="center">
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=kiran4204&label=Profile%20Views&color=blue&style=flat" alt="Profile Views"/>
-</p>
+# 👋 Hey, I'm Kiran!
+
+### 🤖 AI & ML Enthusiast | 🐍 Python Developer | 📊 Aspiring Data Analyst
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Exploring+Artificial+Intelligence;Building+with+Python;Learning+Data+Analytics;Turning+Ideas+into+Projects" alt="Typing SVG" />
+
+<img src="https://komarev.com/ghpvc/?username=kiran4204&label=Profile%20Visitors&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+
+</div>
 
 ---
 
-### 🙋‍♂️ About Me
+## 🧑‍💻 A Little About Me
 
-- 🤖 Interested in Artificial Intelligence, Machine Learning, and Data Science.
+I'm passionate about exploring the intersection of **technology, intelligence, and business**.
+
+- 🤖 Interested in AI, Machine Learning, and Data Science.
 - 🐍 Exploring Python programming and machine learning algorithms.
-- 📊 Interested in Data Analytics, Business Intelligence, and Data Visualization.
+- 📊 Interested in Business Analytics and Data Visualization.
 - 🌐 Enjoy building web applications and exploring new technologies.
-- 🧠 Currently exploring NLP, BERT, and Transformer models.
-- 💡 Passionate about learning, experimenting, and solving real-world problems.
-- 🎮 Gaming enthusiast and ship lover. 🚢
+- 🧠 Exploring NLP, BERT, and Transformer models.
+- 💡 Always curious about learning and solving real-world problems.
+- 🎮 Gaming enthusiast | 🚢 Ship lover.
 
 ---
 
-### 🎓 Education
+## 🎓 Education
 
-- **MBA (Master of Business Administration)** – Currently Pursuing
-- **B.Tech in Artificial Intelligence & Machine Learning** – Graduate
+<table>
+<tr>
+<td width="50%" align="center">
 
----
+### 🎓 B.Tech
 
-### 💻 Technical Skills
+**Artificial Intelligence & Machine Learning**
 
-**Programming Languages**
-- Python, R, SQL, HTML, CSS, JavaScript
+Graduate
 
-**AI & Machine Learning**
-- BERT, NLP, Scikit-learn, TensorFlow, Keras
-- SVM, Multinomial Naive Bayes
+</td>
+<td width="50%" align="center">
 
-**Data Analytics & Visualization**
-- Power BI, Pandas, Seaborn
-- RStudio, Statistical Analysis
+### 📚 MBA
 
-**Web Development**
-- Angular, Bootstrap, Flask, FastAPI, Streamlit
+**Master of Business Administration**
 
-**Databases & Tools**
-- MySQL, SQLite, Oracle EBS
-- Git, GitHub, Jupyter Notebook, Google Colab
+Currently Pursuing
+
+</td>
+</tr>
+</table>
 
 ---
 
-### 🚀 Featured Projects
+## ⚙️ Tech Stack & Tools
 
-**1. AI Content Classification using BERT**
-- Fine-tuned BERT model to distinguish AI-generated and human-written content.
-- Explored NLP and Transformer architecture.
-- Highlighted AI-generated sections.
+### 💻 Programming & Web Development
 
-**2. Restaurant Review Sentiment Classification**
-- Classified restaurant reviews as Appreciative or Critical.
-- Implemented SVM and Multinomial Naive Bayes.
-- Achieved approximately 80% accuracy.
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white"/>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white"/>
+<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white"/>
+</p>
 
-**3. Car Garage Web Application**
-- Developed a static web application using Angular.
-- Designed user-friendly interfaces using HTML and CSS.
+### 🤖 AI, Machine Learning & Data Science
 
-**4. Data Analytics & Regression Projects**
-- Performed regression analysis using R.
-- Explored statistical techniques and business datasets.
-- Practiced data visualization and interpretation.
+<p>
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
+<img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white"/>
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+</p>
+
+### 🗄️ Databases & Development Tools
+
+<p>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
+<img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black"/>
+</p>
+
+**Additional exposure:** Flask, FastAPI, Seaborn, Oracle EBS, NLP, BERT, SVM and Multinomial Naive Bayes.
 
 ---
 
-### 📊 GitHub Statistics
+## 🚀 Featured Projects
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kiran4204&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
-</p>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kiran4204&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-</p>
+### 🤖 AI Content Classification
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kiran4204&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-</p>
+Detecting AI-generated vs. human-written content using a fine-tuned BERT model.
+
+- NLP
+- BERT
+- Transformers
+- Text Classification
+
+</td>
+<td width="50%" valign="top">
+
+### 📊 Restaurant Sentiment Analysis
+
+Classifying restaurant reviews into Appreciative and Critical categories.
+
+- SVM
+- Multinomial Naive Bayes
+- Keras
+- ~80% Accuracy
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🌐 Car Garage Web Application
+
+A static web application designed using Angular.
+
+- Angular
+- HTML
+- CSS
+- Bootstrap
+
+</td>
+<td width="50%" valign="top">
+
+### 📈 Data Analytics & Regression
+
+Exploring business datasets, regression analysis, and statistical techniques.
+
+- R
+- Statistical Analysis
+- Data Visualization
+- Business Analytics
+
+</td>
+</tr>
+</table>
 
 ---
 
-### 🤝 Connect With Me
+## 📊 GitHub Dashboard
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/b-venkat-kiran/" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="35" width="40" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:bvk158@gmail.com">
-    <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" height="35" width="40" alt="Email"/>
-  </a>
-</p>
+<div align="center">
 
-📧 Email: bvk158@gmail.com
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=kiran4204&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kiran4204&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+
+<br/>
+
+<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=kiran4204&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+
+</div>
 
 ---
 
-<p align="center">
-  💡 "Learning, Building, and Growing Every Day."
-</p>
+## 🌐 Let's Connect!
 
-<p align="center">
-  ⭐ Thanks for visiting my profile! ⭐
-</p>
+<div align="center">
+
+<a href="https://www.linkedin.com/in/b-venkat-kiran/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:bvk158@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 "Learn. Build. Experiment. Repeat."
+
+</div>
