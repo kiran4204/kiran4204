@@ -47,5 +47,21 @@
 - NLP & Transformers
 
 
+<h2 align="center">📊 GitHub Statistics</h2>
+
+<p align="center">
+  <img 
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=kiran4204&show_icons=true&locale=en&layout=compact"
+    alt="Top Languages"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=kiran4204&show_icons=true&locale=en"
+    alt="GitHub Statistics"
+  />
+</p>
+
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=kiran4204&" alt="kiran4204" /></p>
