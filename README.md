@@ -98,9 +98,9 @@ Currently Pursuing
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" height="50%">
 
-###<center>🤖 AI Content Classification</center>
+###🤖 AI Content Classification
 
 Detecting AI-generated vs. human-written content using a fine-tuned BERT model.
 
