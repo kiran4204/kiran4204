@@ -38,6 +38,13 @@
 <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p> &nbsp;
 
 
+## 🤖 AI Content Classification using BERT
+
+- Fine-tuned BERT Model
+- Detect AI-generated vs Human-written Content
+- Highlighted AI-generated sections
+- NLP & Transformers
+
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=kiran4204&show_icons=true&locale=en&layout=compact" alt="kiran4204" /></p>
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=kiran4204&show_icons=true&locale=en" alt="kiran4204" /></p>
