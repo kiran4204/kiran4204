@@ -1,15 +1,15 @@
 
+
 <div align="center">
 
-# 👋 Hey, I'm Kiran!
+# 👋 Hi, I'm Kiran!
 
-### 🤖 AI & ML Enthusiast | 🐍 Python Developer | 📊 Aspiring Data Analyst
+### 🤖 AI & ML Enthusiast | 🐍 Python Developer | 📊 Data Analytics
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Exploring+Artificial+Intelligence;Building+with+Python;Learning+Data+Analytics;Turning+Ideas+into+Projects" alt="Typing SVG" />
-
-<img src="https://komarev.com/ghpvc/?username=kiran4204&label=Profile%20Visitors&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+<img src="https://komarev.com/ghpvc/?username=kiran4204&label=Profile%20Views&color=blue&style=flat" alt="Profile Views"/>
 
 </div>
+
 
 ---
 
@@ -156,12 +156,6 @@ Exploring business datasets, regression analysis, and statistical techniques.
 ## 📊 GitHub Dashboard
 
 <div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=kiran4204&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kiran4204&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-
-<br/>
 
 <img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=kiran4204&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 
