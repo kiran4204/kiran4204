@@ -96,9 +96,10 @@ Currently Pursuing
 
 ## 🚀 Featured Projects
 
-<table>
+
+<table width="100%">
 <tr>
-<td width="50%" valign="top" height="50%">
+<td width="50%" align="center" valign="middle" style="padding: 25px;">
 
 ### 🤖 AI Content Classification
 
@@ -110,7 +111,7 @@ Detecting AI-generated vs. human-written content using a fine-tuned BERT model.
 - Text Classification
 
 </td>
-<td width="50%" valign="top" height="50%">
+<td width="50%" align="center" valign="middle" style="padding: 25px;">
 
 ### 📊 Restaurant Sentiment Analysis
 
@@ -123,8 +124,9 @@ Classifying restaurant reviews into Appreciative and Critical categories.
 
 </td>
 </tr>
+
 <tr>
-<td width="50%" valign="top" height="50%">
+<td width="50%" align="center" valign="middle" style="padding: 25px;">
 
 ### 🌐 Car Garage Web Application
 
@@ -136,7 +138,7 @@ A static web application designed using Angular.
 - Bootstrap
 
 </td>
-<td width="50%" valign="top" height="50%">
+<td width="50%" align="center" valign="middle" style="padding: 25px;">
 
 ### 📈 Data Analytics & Regression
 
@@ -150,6 +152,7 @@ Exploring business datasets, regression analysis, and statistical techniques.
 </td>
 </tr>
 </table>
+
 
 ---
 
