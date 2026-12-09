@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 👋 Hi, I'm Kiran!
+# 👋 Hi, I'm BVKiran!
 
 ### 🤖 AI & ML Enthusiast | 🐍 Python Developer | 📊 Data Analytics
 
