@@ -105,10 +105,10 @@ Currently Pursuing
 
 Detecting AI-generated vs. human-written content using a fine-tuned BERT model.
 
-- NLP
-- BERT
-- Transformers
-- Text Classification
+ NLP
+ BERT
+ Transformers
+ Text Classification
 
 </td>
 <td width="50%" align="center" valign="middle" style="padding: 25px;">
