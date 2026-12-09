@@ -100,7 +100,7 @@ Currently Pursuing
 <tr>
 <td width="50%" valign="top" height="50%">
 
-###🤖 AI Content Classification
+### 🤖 AI Content Classification
 
 Detecting AI-generated vs. human-written content using a fine-tuned BERT model.
 
@@ -110,7 +110,7 @@ Detecting AI-generated vs. human-written content using a fine-tuned BERT model.
 - Text Classification
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" height="50%">
 
 ### 📊 Restaurant Sentiment Analysis
 
@@ -124,7 +124,7 @@ Classifying restaurant reviews into Appreciative and Critical categories.
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" height="50%">
 
 ### 🌐 Car Garage Web Application
 
@@ -136,7 +136,7 @@ A static web application designed using Angular.
 - Bootstrap
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" height="50%">
 
 ### 📈 Data Analytics & Regression
 
