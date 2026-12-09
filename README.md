@@ -99,21 +99,21 @@ Currently Pursuing
 
 <table width="100%">
 <tr>
-<td width="50%" align="center" valign="middle" style="padding: 25px;">
+<td width="50%" valign="top">
 
-### 🤖 AI Content Classification
+<h3 align="center">🤖 AI Content Classification</h3>
 
 Detecting AI-generated vs. human-written content using a fine-tuned BERT model.
 
- NLP
- BERT
- Transformers
- Text Classification
+- NLP
+- BERT
+- Transformers
+- Text Classification
 
 </td>
-<td width="50%" align="center" valign="middle" style="padding: 25px;">
+<td width="50%" valign="top">
 
-### 📊 Restaurant Sentiment Analysis
+<h3 align="center">📊 Restaurant Sentiment Analysis</h3>
 
 Classifying restaurant reviews into Appreciative and Critical categories.
 
@@ -126,9 +126,9 @@ Classifying restaurant reviews into Appreciative and Critical categories.
 </tr>
 
 <tr>
-<td width="50%" align="center" valign="middle" style="padding: 25px;">
+<td width="50%" valign="top">
 
-### 🌐 Car Garage Web Application
+<h3 align="center">🌐 Car Garage Web Application</h3>
 
 A static web application designed using Angular.
 
@@ -138,9 +138,9 @@ A static web application designed using Angular.
 - Bootstrap
 
 </td>
-<td width="50%" align="center" valign="middle" style="padding: 25px;">
+<td width="50%" valign="top">
 
-### 📈 Data Analytics & Regression
+<h3 align="center">📈 Data Analytics & Regression</h3>
 
 Exploring business datasets, regression analysis, and statistical techniques.
 
@@ -152,6 +152,7 @@ Exploring business datasets, regression analysis, and statistical techniques.
 </td>
 </tr>
 </table>
+
 
 
 ---
