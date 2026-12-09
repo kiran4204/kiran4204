@@ -100,7 +100,7 @@ Currently Pursuing
 <tr>
 <td width="50%" valign="top">
 
-<center>### 🤖 AI Content Classification</center>
+###<center>🤖 AI Content Classification</center>
 
 Detecting AI-generated vs. human-written content using a fine-tuned BERT model.
 
